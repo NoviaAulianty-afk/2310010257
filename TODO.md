@@ -1,0 +1,29 @@
+uaises- [x] Create Prodi_model.php with CRUD methods
+- [x] Create Prodi.php controller with CRUD methods
+- [x] Create Prodi_view.php for listing prodi data
+- [x] Create Prodi_tambah.php for add form
+- [x] Create Prodi_edit.php for edit form
+- [x] Test the Prodi CRUD functionality
+- [x] Fix base_url in config.php (removed extra slash)
+- [x] Fix Mahasiswa_model.php join syntax error
+- [x] Fix Mahasiswa controller tambah method to pass prodi data
+- [x] Fix Mahasiswa controller edit method to use correct method name
+- [x] Fix Mahasiswa_tambah.php form structure and add required attributes
+- [x] Fix Mahasiswa_edit.php to include prodi selection and correct field names
+- [x] Update Mahasiswa_view.php to display prodi and correct field names
+- [x] Update Mahasiswa controller index to use lihatData method for join
+- [x] Add getAll method to Prodi_model.php
+- [x] Update Mahasiswa controller to match lecturer's code structure
+- [x] Add alamat field to Mahasiswa forms and views
+- [x] Add get_all, get_by_id, insert, update, delete methods to Mahasiswa_model.php
+- [x] Update Mahasiswa controller methods to use new model methods
+- [x] Fix perbaharui method to use id_mahasiswa from post data
+- [x] Update Mahasiswa_edit.php form action and add hidden id field
+- [x] Change field name from nama_mhs to nama in controller, model, and views
+- [x] Update database table to use 'nama' instead of 'nama_mhs' and 'NIM' instead of 'nim'
+- [x] Keep 'prodi' field in database but remove display from table view (only show NO, NIM, Nama, Aksi)
+- [x] Update Prodi_model.php to use lecturer's method names (get_all, get_by_id, insert, update, delete)
+- [x] Update Prodi.php controller to use new model method names
+- [x] Restore Program Studi column display in Mahasiswa table view
+- [x] Create mahasiswa_print.php view for data printing
+- [x] Add Cetak Data link to Mahasiswa view
